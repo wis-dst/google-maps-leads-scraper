@@ -1,0 +1,14 @@
+# Check out text files with LF on every OS, so Prettier and the shell scripts
+# behave the same on Windows as in CI (Linux), whatever core.autocrlf says.
+* text=auto eol=lf
+
+# Binary assets: never convert.
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
+*.icns binary
+*.mp4 binary
+*.mp3 binary
+*.wav binary
+*.pyc binary
